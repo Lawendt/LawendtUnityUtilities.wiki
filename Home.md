@@ -128,13 +128,5 @@ And it's also made by me :)
 #### [Snap Anchors](https://assetstore.unity.com/packages/tools/gui/snap-anchors-69856)
 Snap anchors of the UI.
 
-## Others useful repos:
-
-#### [Unity Size Explorer](https://github.com/aschearer/unitysizeexplorer)
-Graphic visualization of the build size of unity.
-
-#### [Prototype](https://github.com/inkle/prototype)
-Implementation of prototype pattern.
-
 
 
