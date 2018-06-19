@@ -1,5 +1,3 @@
-# Welcome
-
 This is a repo for a bunch of utility scripts for unity! Some of them were made by me (@[lawendt](lawendt.github.io)), but others were developed by others and properly credit!
 
 # Asset List
