@@ -67,14 +67,6 @@ Developed by @sandwich_cool
 
 avaiable @ https://twitter.com/sandwich_cool/status/815917262490234881
 
-#### Events Manager
-Interface of a event system using objects as message.
-Some modifications were made from the original.
-
-Original created by Ben D'Angelo. 
-
-Available @ https://gist.github.com/bendangelo/093edb33c2e844c5c73a
-
 #### Highlight Atribute
 Highligh an atribute on the inspector
 
