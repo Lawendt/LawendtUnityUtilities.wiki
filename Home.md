@@ -44,41 +44,41 @@ Supports going backwards and forwards through your recent scene history, as well
 
 Developed by @jringrose
 
-avaiable @ https://gist.github.com/jringrose
+Original avaiable @ https://gist.github.com/jringrose
 
 ### Inspector Read Only
 Use this InspectorReadOnly attribute for public fields that you want to easily inspect in the editor without allowing modifications. InspectorReadOnlyDrawer needs to be inside an Editor folder.
 
 Developed by @jringrose
 
-avaiable @ https://gist.github.com/jringrose
+Original avaiable @ https://gist.github.com/jringrose
 
 ### AutoFind
 AutoFind attribute: automatically find the best component, will search in children if asked nicely, cycle through all found components.
 
 Developed by @sandwich_cool
 
-avaiable @ https://twitter.com/sandwich_cool/status/815917262490234881
+Original avaiable @ https://twitter.com/sandwich_cool/status/815917262490234881
 
 ### Highlight Atribute
 Highligh an atribute on the inspector
 
 Developed by LotteMakesStuff.
 
-Available @ https://gist.github.com/LotteMakesStuff/2d3c6dc7a913ed118601db95735574de
+Original available @ https://gist.github.com/LotteMakesStuff/2d3c6dc7a913ed118601db95735574de
 
 ### Edit Prefab
 Unity editor script for better editing of prefabs.
 
 Developed by ulrikdamm.
 
-Available @ https://gist.github.com/ulrikdamm/338392c3b0900de225ec6dd10864cab4
+Original available @ https://gist.github.com/ulrikdamm/338392c3b0900de225ec6dd10864cab4
 
 ### Group Under Parent
 Adds a `ctrl + shift + g` command that groups the selected game objects inside a empty game object 
 Developed by Daniel Mullins.
 
-Available @ https://twitter.com/DMullinsGames/status/918903368201920514
+Original available @ https://twitter.com/DMullinsGames/status/918903368201920514
 
 ### Reference finder
 Reference finder - Finds prefabs that reference an object in unity
@@ -86,21 +86,21 @@ To use, stick this under a folder named "Editor", then right click an object/scr
 
 Developed by Dave Lloyd
 
-Available @ www.powerhoof.com
+Original available @ www.powerhoof.com
 
 ### Custom Inspector Creator
 Editor extension that adds a tool to automagically generate boilerplate custom inspector code
 
 Developed by @LotteMakesStuff
 
-Available @ https://gist.github.com/LotteMakesStuff/cb63e4e25e5dfdda19a95380e9c03436
+Original available @ https://gist.github.com/LotteMakesStuff/cb63e4e25e5dfdda19a95380e9c03436
 
 ### Extend ScriptableObject Drawer
 Displays the fields of a ScriptableObject in the inspector
 
 Developed by @tomkail
 
-Available @ https://gist.github.com/tomkail/ba4136e6aa990f4dc94e0d39ec6a058c
+Original available @ https://gist.github.com/tomkail/ba4136e6aa990f4dc94e0d39ec6a058c
 
 
 
