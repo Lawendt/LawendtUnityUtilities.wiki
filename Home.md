@@ -2,12 +2,11 @@ This is a repo for a bunch of utility scripts for unity! Some of them were made 
 
 # Asset List
 
-### Fade Manager & Extended Renderer
-Adds fades functions to Text, Images, SpriteRenderer, Materials and AudioSource.
-Uses an Fade Manager to manage the fade.
+### ScriptableObject Drawer
+Extend the scriptableObject to show a `create` button when there is no scriptable object referenced.
+Add the `ScriptableObjectAttribute` that displays the fields of a ScriptableObject in the inspector.
 
-### Extended Parse
-Adds some new parses functions to string.
+Original developed by @tomkail and available [here](https://gist.github.com/tomkail/ba4136e6aa990f4dc94e0d39ec6a058c)
 
 ### Show If Property
 Property to only show field if the given conditions are meet. 
@@ -15,6 +14,13 @@ Conditions can be:
 * if inputed field is true
 * if inputed field is equal to input value
 * if inputed method returns true
+
+### Fade Manager & Extended Renderer
+Adds fades functions to Text, Images, SpriteRenderer, Materials and AudioSource.
+Uses an Fade Manager to manage the fade.
+
+### Extended Parse
+Adds some new parses functions to string.
 
 ### Extended Editor
 Adds a function that draws the script propriety.
@@ -94,13 +100,6 @@ Editor extension that adds a tool to automagically generate boilerplate custom i
 Developed by @LotteMakesStuff
 
 Original available @ https://gist.github.com/LotteMakesStuff/cb63e4e25e5dfdda19a95380e9c03436
-
-### Extend ScriptableObject Drawer
-Displays the fields of a ScriptableObject in the inspector
-
-Developed by @tomkail
-
-Original available @ https://gist.github.com/tomkail/ba4136e6aa990f4dc94e0d39ec6a058c
 
 
 
