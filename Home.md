@@ -73,13 +73,6 @@ Developed by LotteMakesStuff.
 
 Original available @ https://gist.github.com/LotteMakesStuff/2d3c6dc7a913ed118601db95735574de
 
-### Edit Prefab
-Unity editor script for better editing of prefabs.
-
-Developed by ulrikdamm.
-
-Original available @ https://gist.github.com/ulrikdamm/338392c3b0900de225ec6dd10864cab4
-
 ### Group Under Parent
 Adds a `ctrl + shift + g` command that groups the selected game objects inside a empty game object 
 Developed by Daniel Mullins.
@@ -102,4 +95,13 @@ Developed by @LotteMakesStuff
 Original available @ https://gist.github.com/LotteMakesStuff/cb63e4e25e5dfdda19a95380e9c03436
 
 
+***
 
+# Deprecated
+
+### Edit Prefab
+Unity editor script for better editing of prefabs.
+
+Developed by ulrikdamm.
+
+Original available @ https://gist.github.com/ulrikdamm/338392c3b0900de225ec6dd10864cab4
